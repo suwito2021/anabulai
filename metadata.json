@@ -1,0 +1,5 @@
+{
+  "name": "AnabulAI",
+  "description": "An AI-powered exam grading and analysis dashboard allowing teachers to manage answer keys, input student answers, and visualize class performance with Gemini-powered insights.",
+  "requestFramePermissions": []
+}
